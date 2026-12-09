@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v1"
+    "label_taxonomy_version": "road_damage_v2"
   },
   "imaging_setup": {
     "camera": "DJI M600 Pro six-motor UAV with a three-axis gimbal carrying a Sony Alpha 7R III (35.9 x 24.0 mm full-frame CMOS, 42 MP, 35 mm fixed lens, F2.8, 7952x5304 frames)",
@@ -231,7 +231,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -245,15 +245,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "Block crack",
-          "Sealed Block Crack"
+          "Block crack"
         ],
         "source_labels": [
           "Block crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -275,7 +274,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -291,15 +290,14 @@
         "aliases": [
           "longitudinal",
           "Longitudinal crack",
-          "Lane Longitudinal Crack",
-          "Sealed Longitudinal Crack"
+          "Lane Longitudinal Crack"
         ],
         "source_labels": [
           "Longitudinal crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -315,16 +313,14 @@
         "aliases": [
           "transverse",
           "Transverse crack",
-          "Transvers Crack",
-          "Sealed Transvers Cracks",
-          "Sealed Transverse Crack"
+          "Transvers Crack"
         ],
         "source_labels": [
           "Transverse crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -345,7 +341,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -366,7 +362,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       }
     ],
