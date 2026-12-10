@@ -9,3 +9,7 @@
 
 Primary reference:
 - Article DOI: 10.1016/j.autcon.2021.103991
+
+## Notes
+
+- RDD2022's China_Drone images (2,401) are byte-identical copies of UAPD images; LRDDB image totals count them here.

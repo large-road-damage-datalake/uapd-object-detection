@@ -162,6 +162,21 @@
       "images_without_annotation_file": 1
     }
   },
+  "image_overlap": {
+    "n_unique_images": 3151,
+    "rule": "Copies, resized copies and crops of an image in another LRDDB package count once, in the package that holds the original.",
+    "audit_date": "2026-12-10",
+    "counted_elsewhere": [],
+    "duplicate_files": 0,
+    "reused_by": [
+      {
+        "dataset": "rdd2022-object-detection",
+        "n_images": 2401,
+        "relation": "copies",
+        "detail": "All China_Drone images are byte-identical copies of UAPD images."
+      }
+    ]
+  },
   "geographic_coverage": {
     "countries": [
       {
