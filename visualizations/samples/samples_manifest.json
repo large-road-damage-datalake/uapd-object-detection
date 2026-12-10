@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c4_Block_crack-Longitudinal_crack-Oblique_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/UAPD/images\\0034_3_3.JPG",
+      "source": "0034_3_3.JPG",
       "classes": [
         "Block crack",
         "Longitudinal crack",
@@ -27,7 +27,7 @@
     },
     {
       "file": "sample_02_c1_Oblique_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/UAPD/images\\0145_2_5.JPG",
+      "source": "0145_2_5.JPG",
       "classes": [
         "Oblique crack"
       ],
@@ -49,7 +49,7 @@
     },
     {
       "file": "sample_03_c2_Pothole-Transverse_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/UAPD/images\\0134_1_6.JPG",
+      "source": "0134_1_6.JPG",
       "classes": [
         "Pothole",
         "Transverse crack"
@@ -72,7 +72,7 @@
     },
     {
       "file": "sample_04_c1_Longitudinal_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/UAPD/images\\1178_5_7.JPG",
+      "source": "1178_5_7.JPG",
       "classes": [
         "Longitudinal crack"
       ],
@@ -94,7 +94,7 @@
     },
     {
       "file": "sample_05_c2_Longitudinal_crack-Transverse_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/UAPD/images\\0018_2_6.JPG",
+      "source": "0018_2_6.JPG",
       "classes": [
         "Longitudinal crack",
         "Transverse crack"
@@ -117,7 +117,7 @@
     },
     {
       "file": "sample_06_c2_Alligator_crack-Longitudinal_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/UAPD/images\\0012_5_6.JPG",
+      "source": "0012_5_6.JPG",
       "classes": [
         "Alligator crack",
         "Longitudinal crack"
@@ -140,7 +140,7 @@
     },
     {
       "file": "sample_07_c1_Repair.jpg",
-      "source": "D:/PhD/Datasets/object_detection/UAPD/images\\0077_1_6.JPG",
+      "source": "0077_1_6.JPG",
       "classes": [
         "Repair"
       ],
@@ -162,7 +162,7 @@
     },
     {
       "file": "sample_08_c1_Repair.jpg",
-      "source": "D:/PhD/Datasets/object_detection/UAPD/images\\0080_1_8.JPG",
+      "source": "0080_1_8.JPG",
       "classes": [
         "Repair"
       ],
@@ -184,7 +184,7 @@
     },
     {
       "file": "sample_09_c2_Longitudinal_crack-Transverse_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/UAPD/images\\0050_5_8.JPG",
+      "source": "0050_5_8.JPG",
       "classes": [
         "Longitudinal crack",
         "Transverse crack"
@@ -207,7 +207,7 @@
     },
     {
       "file": "sample_10_c1_Alligator_crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/UAPD/images\\0172_6_8.JPG",
+      "source": "0172_6_8.JPG",
       "classes": [
         "Alligator crack"
       ],
